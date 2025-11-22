@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="a2fd8132c39132109a1b784ed4013165" label="Risk Controls" max_length="40" name="x_1433234_cyber_ri_risk_control" type="collection">
+        <element attributes="edge_encryption_enabled=true" display="true" label="Control Name" mandatory="true" max_length="100" name="control_name" type="string"/>
+        <element choice="1" label="Control Type" mandatory="true" max_length="40" name="control_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Detective" sequence="1" value="detective"/>
+                <element inactive_on_update="false" label="Corrective" sequence="2" value="corrective"/>
+                <element inactive_on_update="false" label="Preventive" sequence="0" value="preventive"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="1000" name="description" type="string"/>
+    </element>
+</database>

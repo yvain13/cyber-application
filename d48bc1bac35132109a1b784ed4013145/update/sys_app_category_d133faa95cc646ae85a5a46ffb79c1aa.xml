@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_category">
+    <sys_app_category action="INSERT_OR_UPDATE">
+        <default_order/>
+        <name>cyber_risk_intelligence</name>
+        <style>border-color: #e74c3c; background-color: #fdf2f2;</style>
+        <sys_class_name>sys_app_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-22 15:03:38</sys_created_on>
+        <sys_id>d133faa95cc646ae85a5a46ffb79c1aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>cyber_risk_intelligence</sys_name>
+        <sys_package display_value="Cyber Risk I" source="x_1433234_cyber_ri">d48bc1bac35132109a1b784ed4013145</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cyber Risk I">d48bc1bac35132109a1b784ed4013145</sys_scope>
+        <sys_update_name>sys_app_category_d133faa95cc646ae85a5a46ffb79c1aa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-22 15:03:38</sys_updated_on>
+    </sys_app_category>
+</record_update>

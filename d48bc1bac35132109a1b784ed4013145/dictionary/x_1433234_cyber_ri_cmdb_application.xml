@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="bafd8132c39132109a1b784ed40131e9" label="Application Inventory" max_length="40" name="x_1433234_cyber_ri_cmdb_application" type="collection">
+        <element choice="1" label="Criticality" mandatory="true" max_length="40" name="criticality" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Critical" sequence="3" value="critical"/>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Application Name" mandatory="true" max_length="100" name="name" type="string"/>
+        <element attributes="encode_utf8=false" label="Business Owner" max_length="32" name="business_owner" reference="sys_user" type="reference"/>
+        <element attributes="encode_utf8=false" label="Support Group" max_length="32" name="support_group" reference="sys_user_group" type="reference"/>
+        <index name="index">
+            <element name="business_owner"/>
+        </index>
+        <index name="index2">
+            <element name="support_group"/>
+        </index>
+    </element>
+</database>

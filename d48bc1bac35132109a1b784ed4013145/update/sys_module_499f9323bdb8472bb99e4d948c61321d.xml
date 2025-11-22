@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "name": "x-1433234-cyber-risk-i",
+  "version": "1.0.0",
+  "description": "[BUILD AGENT GENERATED]:  A comprehensive Vulnerability-Security Intelligence application for managing applications, vulnerabilities, risk controls, security incidents with full analytics dashboard and drill-down capabilities.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "now-sdk build",
+    "deploy": "now-sdk install",
+    "transform": "now-sdk transform",
+    "types": "now-sdk dependencies"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.0.2",
+    "@servicenow/glide": "26.0.1",
+    "eslint": "8.50.0",
+    "@servicenow/eslint-plugin-sdk-app-plugin": "4.0.2"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "recharts": "2.8.0"
+  }
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1433234_cyber_ri/x-1433234-cyber-risk-i/1.0.0/package.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-22 15:03:39</sys_created_on>
+        <sys_id>499f9323bdb8472bb99e4d948c61321d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1433234_cyber_ri/x-1433234-cyber-risk-i/1.0.0/package.json</sys_name>
+        <sys_package display_value="Cyber Risk I" source="x_1433234_cyber_ri">d48bc1bac35132109a1b784ed4013145</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cyber Risk I">d48bc1bac35132109a1b784ed4013145</sys_scope>
+        <sys_update_name>sys_module_499f9323bdb8472bb99e4d948c61321d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-22 15:03:39</sys_updated_on>
+    </sys_module>
+</record_update>
